@@ -11,7 +11,7 @@
 // Update, EmitParticles, GetBirthRateInterpolator, pMasterParticleSystem, fLastScaledTime, pModifier, spInterpolator, fFrequency, fPhase, fLoKeyTime, fHiKeyTime, fStartTime, fLastTime, fWeightedLastTime, fScaledTime, pTarget, usFlags, fTime: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
 // usNumEmitters: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
 // NiRefObject, NiObject, NiObjectNET, NiPSysEmitterCtlr, NiTimeController, NiInterpolator, NiFloatInterpolator, NiBlendInterpolator, NiBlendFloatInterpolator, BSMasterParticleSystem, NiParticleSystem, NiUpdateData, m_ucArraySize, m_ucInterpCount, m_ucSingleIdx: STANDIN SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
-// GetHighestWeightedIndex: SIBLING(fo4-private@1b765c70, author-permission)
+// GetHighestWeightedIndex: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
 // DeleteThis, GetRTTI: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // GetInterpolator, InterpArrayItem, m_pkInterpArray, m_pkSingleInterpolator: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
 // NiDynamicCast, IsKindOf, GetBit, ms_RTTI, g_invalidIndex, a_data, a_curTime, a_stopTime, a_startTime, a_emitStart, a_emitStop, a_birthRate, a_time, a_target, a_value, a_index, a_bit, a_object, a_rtti: GUESS(low)

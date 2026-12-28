@@ -14,7 +14,7 @@
 // impactData, position, objectToFollow, playSound1, playSound2: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // soundHandle1, soundHandle2, ImpactSoundDebugData: GUESS(low)
 // hitPosition, aggressor, target, weapon, flags, race, bloodImpactMaterial, impactDataSet, blockBashImpactDataSet, altBlockMaterialType: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
-// BGSImpactDataSet::Function31e680, HitData::GetAggressor, HitData::GetTarget, HitData::HasFlag, g_actor31df300, g_weapon31df2c0, a_left, a_key, a_data, a_debugData, a_source, a_bit, unk00, unk10, unk1C, unk30, unk38, unk140: GUESS(low)
+// BGSImpactDataSet::Function31e680, HitData::GetAggressor, HitData::GetTarget, HitData::HasFlag, g_actor31df300, g_unarmedWeapon31df2c0, a_left, a_key, a_data, a_debugData, a_source, a_bit, unk00, unk10, unk1C, unk30, unk38, unk140: GUESS(low)
 // hitData: SIBLING(momusdigital/f4_decomp@ac7151ed, CC0-1.0)
 // kBlocked, kBlockWithWeapon, kBash, kTimedBash: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT); the header has masks, here they are bit numbers
 // a_event: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
@@ -81,7 +81,7 @@ public:
 static_assert(offsetof(Actor, race) == 0x1F8, "Actor::race offset");
 
 extern Actor*         g_actor31df300;   // external: 0x31df300, the player's actor
-extern TESObjectWEAP* g_weapon31df2c0;  // external: 0x31df2c0
+extern TESObjectWEAP* g_unarmedWeapon31df2c0;  // external: 0x31df2c0
 
 // What is known of one hit.
 struct HitData

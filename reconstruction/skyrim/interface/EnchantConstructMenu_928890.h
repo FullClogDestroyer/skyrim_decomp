@@ -1,16 +1,18 @@
 // Source exposure: mixed (community declarations; CrashLogger PDB names; the executable's run-time type information; the pinned image listing). The included GFxValue header records sibling comparisons of its own.
 // Code origin: written from the pinned image listing; the class layouts are declarations from CommonLibSSE-NG; names as labelled below
 // SPDX-License-Identifier: MIT (CommonLibSSE-NG declarations, Copyright (c) 2018 Ryan-rsm-McKenzie; full text: licenses/CommonLibSSE-NG.txt)
-// CraftingSubMenus::CraftingSubMenu, CraftingSubMenus::EnchantConstructMenu, CategoryListEntry: EXE_RTTI STANDIN; only the members the compared code uses are declared; declared again because the merged headers name neither the button texts nor the list of entries of the menu
+// CraftingSubMenus::CraftingSubMenu, CraftingSubMenus::EnchantConstructMenu, CategoryListEntry: EXE_RTTI STANDIN; only the members the compared code uses are declared; declared again because no merged header has the button texts and the list of entries together
 // craftingMenu, buttonText, listEntries, selected, craftItemPreview, createEffectFunctor, highlightIndex, currentCategory, hasHighlightedEntry, filterFlag, CategoryListEntry::selected, CategoryListEntry::enabled, BSSimpleList::next, BSTSmartPointer::_ptr: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // ShowInItemCard, Selections, Selections::item, Selections::soulGem, Selections::effects, Selections::numEnchantmentsAllowed, CreateEffectFunctor, CreateEffectFunctor::createdEnchantment, Category, Category::Disenchant, Category::SoulGem, Category::Item, Category::Enchantment, FilterFlag, FilterFlag::DisenchantWeapon, FilterFlag::DisenchantArmor: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // EnchantConstructMenu::UpdateInterface: CRASHLOGGER_PDB(59818@2026.10.24); declared under this name by the merged unit skyrim/interface/EnchantConstructMenu_924080.h
 // InventoryEntryData, InventoryEntryData::object, InventoryEntryData::extraLists, BSSimpleList, EnchantmentItem, ItemChangeEntry, EnchantmentEntry, BSTSmartPointer: STANDIN COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 // ExtraDataList, ExtraDataList::GetExtraTextDisplayData: CRASHLOGGER_PDB(59818@2026.10.24) STANDIN
 // CraftingSubMenu::Function9174d0, CraftingSubMenu::Function917610, EnchantConstructMenu::Function9280e0, a_item: GUESS(low)
-// g_setting20abe68, g_setting20aff78, g_setting20afa50, g_setting20affa8, g_string19739a8: GUESS(low)
-// CategoryListEntry::unk12, unk000, unk050, unk0F8, unk100, unk130, Selections::unk2C, CreateEffectFunctor::unk00, CreateEffectFunctor::unk40, unk200, unk20C, unk210: GUESS(low)
+// g_setting20abe68, g_setting20aff78, g_setting20afa50, g_setting20affa8, g_string19739a8, g_emptyText1b58020: GUESS(low)
+// BSTArrayWithAccess, GetData, a_index: STANDIN GUESS(low); as skyrim/interface/CraftingSubMenu_9187f0.h labels them
+// CategoryListEntry::unk12, CategoryListEntry::Slot02, unk000, unk050, unk0F8, unk100, unk130, Selections::unk2C, CreateEffectFunctor::unk00, CreateEffectFunctor::unk40, unk200, unk20C, unk210: GUESS(low)
 // a_menu: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
+// CategoryListEntry::GetName: COMMUNITY(CharmedBaryon/CommonLibSSE-NG@b93280e, MIT)
 #pragma once
 
 #include <cstddef>
@@ -31,6 +33,7 @@ extern SettingT<GameSettingCollection> g_setting20aff78;
 extern SettingT<GameSettingCollection> g_setting20afa50;
 extern SettingT<GameSettingCollection> g_setting20affa8;
 
+extern const char g_emptyText1b58020[];  // data at 0x1b58020
 extern const char g_string19739a8[];  // external: 0x19739a8
 
 // The extra data of one stack of items; only the lookup used here is declared.
@@ -126,6 +129,8 @@ namespace CraftingSubMenus
         public:
             virtual ~CategoryListEntry();                               // 00
             virtual void ShowInItemCard(EnchantConstructMenu* a_menu);  // 01
+            virtual void Slot02();                                      // 02
+            virtual const char* GetName();                              // 03
 
             std::uint32_t filterFlag;  // 0C
             bool          selected;    // 10

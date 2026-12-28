@@ -58,13 +58,13 @@ namespace CraftingSubMenus
         }
         buttonText.SetElement(0, GFxValue(label));
 
-        label = "";
+        label = g_emptyText1b58020;
         if (selected.item.get() && selected.soulGem.get() && selected.effects.size != 0 &&
             currentCategory != Category::Disenchant && CanRename(craftItemPreview)) {
             label = g_setting20aff78.data.s;
         }
         buttonText.SetElement(2, GFxValue(label));
-        buttonText.SetElement(3, GFxValue(currentCategory != Category::Disenchant ? g_setting20afa50.data.s : ""));
+        buttonText.SetElement(3, GFxValue(currentCategory != Category::Disenchant ? g_setting20afa50.data.s : g_emptyText1b58020));
 
         craftingMenu.Invoke(g_string19739a8, nullptr, nullptr, 0);
     }

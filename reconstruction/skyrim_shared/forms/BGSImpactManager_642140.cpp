@@ -72,7 +72,7 @@ BSEventNotifyControl BGSImpactManager::ProcessEvent(const BGSCombatImpactEvent* 
             byPlayer = aggressor.get() == g_actor31df300;
             material = target->race->bloodImpactMaterial;
             const TESObjectWEAP* const weapon = a_event->hitData->weapon;
-            if (weapon && weapon != g_weapon31df2c0) {
+            if (weapon && weapon != g_unarmedWeapon31df2c0) {
                 impactSet = weapon->impactDataSet;
             } else if (aggressor->race) {
                 impactSet = aggressor->race->impactDataSet;

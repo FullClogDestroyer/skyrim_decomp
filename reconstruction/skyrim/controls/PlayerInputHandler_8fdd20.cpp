@@ -7,7 +7,8 @@
 // Adapted bodies: none
 #include "PlayerInputHandler_8fdd20.h"
 
-// Switches to first person on the view toggle or the zoom keys, and otherwise moves the zoom target.
+// Holding the view toggle remembers the zoom and starts moving it to the least one. The zoom keys move the zoom target;
+// zooming in at the least zoom switches to first person.
 void ThirdPersonState::ProcessButton(ButtonEvent* a_event, PlayerControlsData*)
 {
     UserEvents* userEvents = g_userEvents32048d0;
