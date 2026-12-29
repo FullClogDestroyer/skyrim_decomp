@@ -98,16 +98,23 @@ def compare_members(ctx, root, manifest, image, tasks, build):
 
 
 def held_by_others():
-    """RVAs other contributors hold (live claims and open pull requests), or None when GitHub cannot be read.
+    """RVAs other contributors hold (live claims and open pull requests), or None when GitHub cannot be read
+    or the login is unknown (the listing could not tell your own claims from others').
 
     The same listing `./sr next` and `./sr claim` read; a generator must not write a unit for them (AGENTS.md).
     """
     try:
         import claims
         github = contrib.Ctx(interactive=False, as_json=True).github()
-        return claims.held_by_others(github.open_items(), github.user())
-    except Exception as exc:  # noqa: BLE001 - offline or signed out: say so and keep every member
-        print(f'warning: could not read the claim listing ({type(exc).__name__}); '
+        items = github.open_items()
+        me = github.user()
+        if me:
+            return claims.held_by_others(items, me)
+        print('warning: GitHub login unknown (run gh auth login or set SR_GITHUB_USER), so your claims cannot be '
+              'told from others\'; members other contributors hold are not left out', flush=True)
+        return None
+    except Exception as exc:  # noqa: BLE001 - offline or unreadable: say so and keep every member
+        print(f'warning: could not read the claim listing ({type(exc).__name__}: {exc}); '
               'members other contributors hold are not left out', flush=True)
         return None
 
