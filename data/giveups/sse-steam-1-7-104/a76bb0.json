@@ -18,6 +18,39 @@
       "best_code": {
         "kind": "none"
       }
+    },
+    {
+      "category": "control-flow",
+      "tried": [
+        "a flag, a condition and an early result"
+      ],
+      "still_differs": "the target sets the result in a branch",
+      "suspected_cause": "the comparison of the keys",
+      "best_similarity": 73.12,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
+    },
+    {
+      "category": "inline-set",
+      "tried": [
+        "the comparison operators of the merged content record",
+        "a plain comparison"
+      ],
+      "still_differs": "it matches only with a comparison that also has a case for null, which this caller never reaches",
+      "suspected_cause": "a compare method of the string class that returns a number",
+      "best_similarity": 100.0,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }
