@@ -38,6 +38,22 @@
       "best_code": {
         "kind": "none"
       }
+    },
+    {
+      "category": "register-schedule",
+      "tried": [
+        "raw element pointers in a visitor, iterators, every loop form, the light release as an inline copy of 0x5c19f0"
+      ],
+      "still_differs": "8 instructions: the two use each other place; size, frame and calls are equal",
+      "suspected_cause": "the walk of the effect array",
+      "best_similarity": 92.99,
+      "similarity_basis": "aligned matching bytes of the last compare",
+      "model": "claude-sonnet-5-6",
+      "harness": "sr.cmd",
+      "lane": "contributor",
+      "best_code": {
+        "kind": "none"
+      }
     }
   ]
 }
