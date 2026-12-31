@@ -28,11 +28,10 @@
           "reconstruction",
           "/showIncludes"
         ],
-        "object_sha256": "ac021c1a33384dabdf6a35f548b96857f724712fb8e80d17cd493ee7dda0de06",
+        "object_sha256": "b4bef82aefdd91282d5d9cbf762930979949e124c519351dd1353f20c88f0e1a",
         "opened_equals_closure": true,
         "repository_files_opened": [
           "reconstruction/bscore/AutoMemContext.h",
-          "reconstruction/bscore/BSReadWriteLock.h",
           "reconstruction/bscore/MemoryManager.h",
           "reconstruction/skyrim/ai/combat/CombatPath_8d96b0.h",
           "reconstruction/skyrim/ai/combat/IMovementParameters.h",
@@ -47,7 +46,7 @@
     }
   },
   "ci_confirmation": {
-    "base_sha": "e250996d84d361e7de7016a46e83f05b4f098891",
+    "base_sha": "ce3b07005028a8cee37dee159f386e8010b12f47",
     "build_id": "sse-steam-1-7-104",
     "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
     "conclusion": "success",
@@ -58,7 +57,7 @@
       "machine": "homelab-podman",
       "os": "linux"
     },
-    "head_sha": "d9c399fde34f86fd5e0e15ee60d8762a80468c57",
+    "head_sha": "455bf0fc6e28f8317d0ea070f04892d892bca0a4",
     "host_id": "github-windows-native",
     "job": "hash",
     "kind": "pr-check-hash",
@@ -71,10 +70,10 @@
     "recipe_sha256": "d3b77ebfa44411a6c999e79068c1f0b70b8c41803da5a354f306ee41714b3217",
     "result": "hash-match",
     "run_attempt": 1,
-    "run_id": 52692447181,
+    "run_id": 52876103914,
     "rva": "0x6a65b0",
     "schema": 2,
-    "source_sha256": "c105783a2049b391afe722a3f49cd1b7e3fad4cd641079948070531062a39511",
+    "source_sha256": "e4c53c8cc4bf515336ee9f57cc04d1d49f4fab29c5d7ea710ef74d3c734829ea",
     "status": "pass",
     "symbols": [
       "?Function6a65b0@Actor@@QEBAXAEAV?$BSTSmartPointer@VIMovementParameters@@@@@Z"
@@ -110,7 +109,7 @@
         "candidate": {
           "code_section_sha256": "77608f6d09c4024ef25a4c265dac3eb8fba20c297792a123e0cf15415422cdc1",
           "code_sections": 2,
-          "object_sha256": "ac021c1a33384dabdf6a35f548b96857f724712fb8e80d17cd493ee7dda0de06"
+          "object_sha256": "b4bef82aefdd91282d5d9cbf762930979949e124c519351dd1353f20c88f0e1a"
         },
         "comparator": {
           "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
@@ -190,9 +189,9 @@
         "result": "pass",
         "source": {
           "path": "reconstruction/skyrim_shared/actors/Actor_6a65b0.cpp",
-          "source_revision": "c105783a2049b391afe722a3f49cd1b7e3fad4cd641079948070531062a39511"
+          "source_revision": "e4c53c8cc4bf515336ee9f57cc04d1d49f4fab29c5d7ea710ef74d3c734829ea"
         },
-        "symbol_map_sha256": "dec4d79bf85b27ae1342b5aa19eeec42a61259c8f4628f676af43fae7327266a",
+        "symbol_map_sha256": "a0f82d9b7081e63b1472d29146661396ce3f588cb4185ef2e510ab1f68b4a234",
         "target": {
           "expected_image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f",
           "image_sha256": "846efccf0c1374d71f892907f46549560f2fcb0a75cb87a3eed438baa0f1402f"
@@ -203,11 +202,10 @@
   ],
   "source": {
     "compiled": "reconstruction/skyrim_shared/actors/Actor_6a65b0.cpp",
-    "digest": "c105783a2049b391afe722a3f49cd1b7e3fad4cd641079948070531062a39511",
+    "digest": "e4c53c8cc4bf515336ee9f57cc04d1d49f4fab29c5d7ea710ef74d3c734829ea",
     "digest_method": "tu-sha256-v2",
     "translation_unit": [
       "reconstruction/bscore/AutoMemContext.h",
-      "reconstruction/bscore/BSReadWriteLock.h",
       "reconstruction/bscore/MemoryManager.h",
       "reconstruction/skyrim/ai/combat/CombatPath_8d96b0.h",
       "reconstruction/skyrim/ai/combat/IMovementParameters.h",
@@ -221,8 +219,8 @@
   },
   "submitter": "dunwich",
   "symbol_map": {
-    "path": "reports/sse-steam-1-7-104/unit-symbols/dec4d79bf85b27ae1342b5aa19eeec42a61259c8f4628f676af43fae7327266a.json",
-    "sha256": "dec4d79bf85b27ae1342b5aa19eeec42a61259c8f4628f676af43fae7327266a"
+    "path": "reports/sse-steam-1-7-104/unit-symbols/a0f82d9b7081e63b1472d29146661396ce3f588cb4185ef2e510ab1f68b4a234.json",
+    "sha256": "a0f82d9b7081e63b1472d29146661396ce3f588cb4185ef2e510ab1f68b4a234"
   },
   "toolchain_pin": {
     "path": "tools/verifier/pinned.sha256",

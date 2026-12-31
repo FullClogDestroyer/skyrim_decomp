@@ -13,7 +13,7 @@
       "_CL_"
     ],
     "hosts": {
-      "mac-wine": {
+      "homelab-wine": {
         "command_flags": [
           "/nologo",
           "/c",
@@ -27,7 +27,7 @@
           "/Ireconstruction",
           "/showIncludes"
         ],
-        "object_sha256": "f6df71a4cb617ee670b2084526bc7903612e1096396705ea7f6f031874a2b2b3",
+        "object_sha256": "3ed2d9f3f69dcaacdc9156a0cb9433a5e5ecee9b455e4dabe371bf51bb035358",
         "opened_equals_closure": true,
         "repository_files_opened": [
           "reconstruction/bscore/BSTArray_ce0a20.h",
@@ -36,6 +36,8 @@
           "reconstruction/bsscript/ActiveEffect_5bb120.h",
           "reconstruction/gamebryo/nimain/NiPointer.h",
           "reconstruction/skyrim/ai/BSPointerHandleManagerInterface.h",
+          "reconstruction/skyrim_shared/forms/BaseFormComponent.h",
+          "reconstruction/skyrim_shared/forms/TESForm.h",
           "reconstruction/skyrim_shared/magic/Effect_153790.h",
           "reconstruction/skyrim_shared/magic/SpellItem_155380.h"
         ]
@@ -43,18 +45,18 @@
     }
   },
   "ci_confirmation": {
-    "base_sha": "1068ac014a685f05ff02898762c43ad70273e54f",
+    "base_sha": "ce3b07005028a8cee37dee159f386e8010b12f47",
     "build_id": "sse-steam-1-7-104",
     "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
     "conclusion": "success",
     "event": "pull_request",
     "first_host": {
-      "host_id": "mac-wine",
+      "host_id": "homelab-wine",
       "loader": "wine",
-      "machine": "maintainer-mac",
-      "os": "macos"
+      "machine": "homelab-podman",
+      "os": "linux"
     },
-    "head_sha": "c8e5f1ba55b9b03c71c163fb0e5c3143cc3c195c",
+    "head_sha": "455bf0fc6e28f8317d0ea070f04892d892bca0a4",
     "host_id": "github-windows-native",
     "job": "hash",
     "kind": "pr-check-hash",
@@ -67,10 +69,10 @@
     "recipe_sha256": "a6df3f3f1af44ec7ba9c6e181357718ee3fa4577d33abb58c3176ae33fd52d2c",
     "result": "hash-match",
     "run_attempt": 1,
-    "run_id": 52682358829,
+    "run_id": 52876103914,
     "rva": "0x5bb120",
     "schema": 2,
-    "source_sha256": "490914fdd56fb0ec6a4092e0d9d0bcb0d6a064d623cd3d2ae343b492f565038e",
+    "source_sha256": "647147f39f1cd38b85ea50334deba65c1fdb3cd32a22daa05153612053eaf486",
     "status": "pass",
     "symbols": [
       "?ResetElapsedTime@ActiveEffect@@QEAAXXZ"
@@ -99,14 +101,14 @@
   "reproduction": "Compile with the pinned recipe and compare with tools/verifier/attempt on a registered first host; the second host is the pr-check.yml hash job of the recorded run, which compiles the same source and checks the published target hashes.",
   "runs": [
     {
-      "compared_on": "mac-wine",
-      "compiled_on": "mac-wine",
+      "compared_on": "homelab-wine",
+      "compiled_on": "homelab-wine",
       "report": {
         "acceptance": "not-evaluated",
         "candidate": {
           "code_section_sha256": "f93a8d776b4c43a699ff52b0f554bca258b0fcc3a0c4e956402530c03a9b7593",
           "code_sections": 3,
-          "object_sha256": "f6df71a4cb617ee670b2084526bc7903612e1096396705ea7f6f031874a2b2b3"
+          "object_sha256": "3ed2d9f3f69dcaacdc9156a0cb9433a5e5ecee9b455e4dabe371bf51bb035358"
         },
         "comparator": {
           "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
@@ -198,7 +200,7 @@
         "result": "pass",
         "source": {
           "path": "reconstruction/bsscript/ActiveEffect_5bb120.cpp",
-          "source_revision": "490914fdd56fb0ec6a4092e0d9d0bcb0d6a064d623cd3d2ae343b492f565038e"
+          "source_revision": "647147f39f1cd38b85ea50334deba65c1fdb3cd32a22daa05153612053eaf486"
         },
         "symbol_map_sha256": "efcc922b42c22dd57881483225b97fb2b626bdc08e195ef4af1deb672cbf0f4f",
         "target": {
@@ -211,7 +213,7 @@
   ],
   "source": {
     "compiled": "reconstruction/bsscript/ActiveEffect_5bb120.cpp",
-    "digest": "490914fdd56fb0ec6a4092e0d9d0bcb0d6a064d623cd3d2ae343b492f565038e",
+    "digest": "647147f39f1cd38b85ea50334deba65c1fdb3cd32a22daa05153612053eaf486",
     "digest_method": "tu-sha256-v2",
     "translation_unit": [
       "reconstruction/bscore/BSTArray_ce0a20.h",
@@ -220,6 +222,8 @@
       "reconstruction/bsscript/ActiveEffect_5bb120.h",
       "reconstruction/gamebryo/nimain/NiPointer.h",
       "reconstruction/skyrim/ai/BSPointerHandleManagerInterface.h",
+      "reconstruction/skyrim_shared/forms/BaseFormComponent.h",
+      "reconstruction/skyrim_shared/forms/TESForm.h",
       "reconstruction/skyrim_shared/magic/Effect_153790.h",
       "reconstruction/skyrim_shared/magic/SpellItem_155380.h"
     ]

@@ -28,11 +28,10 @@
           "reconstruction",
           "/showIncludes"
         ],
-        "object_sha256": "90441de3ded9dc92ba18b83985f0f68d79109c9c0f09c9bd03abba8ba1b8fabd",
+        "object_sha256": "dcc38386fa70172772bac59774a83994f93a257aa1ab440695d78521c4cb94de",
         "opened_equals_closure": true,
         "repository_files_opened": [
           "reconstruction/bscore/BSFixedString.h",
-          "reconstruction/bscore/BSReadWriteLock.h",
           "reconstruction/bshavok/hkBool.h",
           "reconstruction/bshavok/hkContainerHeapAllocator.h",
           "reconstruction/bshavok/hkLifoAllocator_bf6460.h",
@@ -53,7 +52,7 @@
     }
   },
   "ci_confirmation": {
-    "base_sha": "e250996d84d361e7de7016a46e83f05b4f098891",
+    "base_sha": "ce3b07005028a8cee37dee159f386e8010b12f47",
     "build_id": "sse-steam-1-7-104",
     "compiler_pins_sha256": "af2c665cb3fc79c2b267bb1a72f0555412e7e22b8d74bb7d13e19539b5aaebcf",
     "conclusion": "success",
@@ -64,7 +63,7 @@
       "machine": "homelab-podman",
       "os": "linux"
     },
-    "head_sha": "d9c399fde34f86fd5e0e15ee60d8762a80468c57",
+    "head_sha": "455bf0fc6e28f8317d0ea070f04892d892bca0a4",
     "host_id": "github-windows-native",
     "job": "hash",
     "kind": "pr-check-hash",
@@ -77,10 +76,10 @@
     "recipe_sha256": "d3b77ebfa44411a6c999e79068c1f0b70b8c41803da5a354f306ee41714b3217",
     "result": "hash-match",
     "run_attempt": 1,
-    "run_id": 52692447181,
+    "run_id": 52876103914,
     "rva": "0x6a2830",
     "schema": 2,
-    "source_sha256": "a258b448d282abd46e577ab92700d980a511f055bb12ed83ab57f3317039b9e3",
+    "source_sha256": "110eb8941777f300fd911de43e0d9ee58778f8f2ef348206ebc15f6fae7a1a16",
     "status": "pass",
     "symbols": [
       "?RequestLOS@Actor@@QEAA?AW4LosLocation6a2830@@PEAV1@M@Z"
@@ -116,7 +115,7 @@
         "candidate": {
           "code_section_sha256": "b8c78ff8a8c47dc8dc4afd2a20252ae637731dabd5e201ea413147600391db9b",
           "code_sections": 5,
-          "object_sha256": "90441de3ded9dc92ba18b83985f0f68d79109c9c0f09c9bd03abba8ba1b8fabd"
+          "object_sha256": "dcc38386fa70172772bac59774a83994f93a257aa1ab440695d78521c4cb94de"
         },
         "comparator": {
           "source_sha256": "6bf71d89b21ea1da2659302269501becec45984942f017f52a1b71d339d08e46",
@@ -217,7 +216,7 @@
         "result": "pass",
         "source": {
           "path": "reconstruction/skyrim_shared/actors/Actor_6a2830.cpp",
-          "source_revision": "a258b448d282abd46e577ab92700d980a511f055bb12ed83ab57f3317039b9e3"
+          "source_revision": "110eb8941777f300fd911de43e0d9ee58778f8f2ef348206ebc15f6fae7a1a16"
         },
         "symbol_map_sha256": "7260616a3a8a45438f04922d9f2eab21821a1bd2f5e778d35a02d4a7c8601371",
         "target": {
@@ -230,11 +229,10 @@
   ],
   "source": {
     "compiled": "reconstruction/skyrim_shared/actors/Actor_6a2830.cpp",
-    "digest": "a258b448d282abd46e577ab92700d980a511f055bb12ed83ab57f3317039b9e3",
+    "digest": "110eb8941777f300fd911de43e0d9ee58778f8f2ef348206ebc15f6fae7a1a16",
     "digest_method": "tu-sha256-v2",
     "translation_unit": [
       "reconstruction/bscore/BSFixedString.h",
-      "reconstruction/bscore/BSReadWriteLock.h",
       "reconstruction/bshavok/hkBool.h",
       "reconstruction/bshavok/hkContainerHeapAllocator.h",
       "reconstruction/bshavok/hkLifoAllocator_bf6460.h",
